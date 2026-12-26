@@ -18,14 +18,23 @@ MANAGE = "https://github.com/AssProfDrbergh/ResearchFindings/actions/workflows/p
 HIDDEN = ROOT / "source" / "hidden-papers.json"
 UPDATED = "2026-12-26"
 
+# Topic headings from Andreas Bergh's topic-arranged publication CV.
+# Topics are independent of publication type, so journal counts stay accurate.
 GROUPS = {
-    1: ("Welfare states & reform", "Welfare states, redistribution, government size and reform"),
-    2: ("Globalisation & development", "Globalisation, development, economic freedom and distribution"),
-    3: ("Trust & institutions", "Trust, institutions, corruption and fairness"),
-    4: ("Public economics", "Education, local government, labour markets and policy design"),
-    5: ("Working papers", "Working papers"),
-    6: ("Books & reports", "Books and reports"),
+    1: ("Populism", "Populism"),
+    2: ("The welfare state and inequality", "The welfare state and inequality"),
+    3: ("Welfare state reform", "Welfare state reform"),
+    4: ("Development & globalization", "Development & globalization"),
+    5: ("Corruption & Local government", "Corruption & Local government"),
+    6: ("Institutions and social norms", "Institutions and social norms"),
+    7: ("Growth", "Growth"),
+    8: ("Migration", "Migration"),
+    9: ("The sharing economy, technology and entrepreneurship", "The sharing economy, technology and entrepreneurship"),
+    10: ("Swedish text books", "Swedish text books"),
+    11: ("Book reviews", "Book reviews"),
+    12: ("Other writing", "Other writing (selection)"),
 }
+TOPICS = json.loads((ROOT / "source" / "topics.json").read_text(encoding="utf-8"))
 SLUG_MAP = json.loads((ROOT / "source" / "slug-map.json").read_text(encoding="utf-8"))
 
 def esc(s): return html.escape(str(s), quote=True)
@@ -46,7 +55,8 @@ def parse():
             authors, year, title = match.groups()
             stable_slug = SLUG_MAP.get(title, f"{year[:4]}-{slug(title)}")
             paper = {"slug": stable_slug, "authors": authors, "year": int(year[:4]),
-                     "citation_year": year, "title": title, "group": group,
+                     "citation_year": year, "title": title, "group": TOPICS[stable_slug],
+                     "topic": GROUPS[TOPICS[stable_slug]][0],
                      "kind": "Journal article" if group <= 4 else "Working paper" if group == 5 else "Book" if "Studentlitteratur" in heading or "kapitalistiska" in title.lower() else "Report",
                      "findings": []}
             papers.append(paper); continue
@@ -64,6 +74,8 @@ def parse():
             paper["findings"].append(item)
     if not papers or any(not p.get("source") or not p["findings"] for p in papers):
         raise ValueError("Missing source or findings")
+    if set(TOPICS) != {p["slug"] for p in papers} or not set(TOPICS.values()) <= set(GROUPS):
+        raise ValueError("Missing or invalid topic assignments")
     if len({p["slug"] for p in papers}) != len(papers):
         raise ValueError("Duplicate publication URL")
     return papers
@@ -77,28 +89,34 @@ def hidden_slugs(papers):
     return set(hidden)
 
 def public_markdown(papers):
-    # Recreate from the original Markdown blocks, retaining source notes.
-    titles = {p["title"] for p in papers}
-    chunks = ["# Suggested citations – Andreas Bergh", "",
-              f"This selected collection contains {len(papers)} distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.", ""]
-    current_section = None
-    emitted_section = None
-    include = False
+    # Reuse source blocks verbatim, but emit them under the CV's topics.
+    blocks = {}
+    current = None
     for line in MD.read_text(encoding="utf-8").splitlines():
         if re.match(r"^## (\d+)\.", line):
-            current_section = line
-            include = False
+            current = None
         elif line.startswith("### "):
             heading = re.sub(r"^\d+\.\s+", "", line[4:])
             match = re.match(r"(.+?) \((\d{4}[a-z]?)\)\. (.+)$", heading)
-            include = bool(match and match.group(3) in titles)
-            if include and current_section != emitted_section:
-                chunks.extend([current_section, ""])
-                emitted_section = current_section
-            if include:
-                chunks.append(line)
-        elif include:
-            chunks.append(line)
+            if not match:
+                raise ValueError(line)
+            current = [line]
+            blocks[match.group(3)] = current
+        elif current is not None:
+            current.append(line)
+    chunks = ["# Suggested citations – Andreas Bergh", "",
+              f"This selected collection contains {len(papers)} distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.", ""]
+    number = 0
+    for group, (_, heading) in GROUPS.items():
+        selected = [p for p in papers if p["group"] == group]
+        if not selected:
+            continue
+        chunks.extend([f"## {heading}", ""])
+        for p in selected:
+            number += 1
+            block = blocks[p["title"]]
+            chunks.append(re.sub(r"^### \d+\.\s+", f"### {number}. ", block[0]))
+            chunks.extend(block[1:])
     return "\n".join(chunks).rstrip() + "\n"
 
 def meta(title, description, prefix, canonical, preview, about=None):
@@ -136,8 +154,8 @@ def card(p):
 def home(papers, preview):
     n = len(papers); claims = sum(len(p["findings"]) for p in papers)
     journal = sum(p["kind"] == "Journal article" for p in papers)
-    filters = ''.join(f'<button type="button" class="filter" data-filter="{k}" aria-pressed="false">{esc(v[0])}</button>' for k,v in GROUPS.items())
-    sections = ''.join(f'<section class="topic-group" data-topic="{k}"><div class="section-title"><h2>{esc(v[1])}</h2><span>{sum(p["group"]==k for p in papers)} works</span></div><div class="paper-grid">{"".join(card(p) for p in papers if p["group"]==k)}</div></section>' for k,v in GROUPS.items())
+    filters = ''.join(f'<button type="button" class="filter" data-filter="{k}" aria-pressed="false">{esc(v[0])}</button>' for k,v in GROUPS.items() if any(p["group"]==k for p in papers))
+    sections = ''.join(f'<section class="topic-group" data-topic="{k}"><div class="section-title"><h2>{esc(v[1])}</h2><span>{sum(p["group"]==k for p in papers)} works</span></div><div class="paper-grid">{"".join(card(p) for p in papers if p["group"]==k)}</div></section>' for k,v in GROUPS.items() if any(p["group"]==k for p in papers))
     title = "Andreas Bergh – Research Findings and Citation Guide"
     desc = "Explore selected economic research by Andreas Bergh: findings, suggested citation sentences and links to the original publications."
     return meta(title, desc, "", CANONICAL, preview)+header("", preview)+f'''
@@ -190,7 +208,7 @@ def about_page(papers, preview):
 def build(out, preview):
     all_papers=parse()
     hidden=hidden_slugs(all_papers)
-    papers=[p for p in all_papers if p["slug"] not in hidden]
+    papers=sorted((p for p in all_papers if p["slug"] not in hidden), key=lambda p:(p["group"],-p["year"],p["title"].casefold()))
     if not papers:
         raise ValueError("At least one work must remain published")
     out.mkdir(parents=True,exist_ok=True)
