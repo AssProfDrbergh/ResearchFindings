@@ -58,6 +58,11 @@ on:
           - "Topping Up and the Political Support for Social Insurance"
           - "Den kapitalistiska välfärdsstaten"
           - "Vad hände med Sveriges reformförmåga?"
+          - "Explaining the Rise of Populism in European Democracies 1980–2018: The Role of Labor Market Institutions and Inequality"
+          - "The Future of Welfare Services: How Worried Should We Be About Wagner, Baumol and Ageing?"
+          - "On the Redistributive Effect of Upper Benefit Limits in Bismarckian Social Insurance"
+          - "Is the Swedish Welfare State a Free Lunch?"
+          - "Work Incentives and Employment Are the Wrong Explanation of Sweden’s Success"
 
 permissions:
   contents: read

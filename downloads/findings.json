@@ -3,6 +3,33 @@
   "note": "Suggested paraphrases; cite original work.",
   "works": [
     {
+      "slug": "2022-populism-labour-market-institutions",
+      "authors": "Bergh & Kärnä",
+      "year": 2022,
+      "citation_year": "2022",
+      "title": "Explaining the Rise of Populism in European Democracies 1980–2018: The Role of Labor Market Institutions and Inequality",
+      "group": 1,
+      "topic": "Populism",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "In a panel of 26 European democracies from 1980 to 2018, disposable-income inequality is not a robust predictor of either left- or right-wing populist voting (Bergh & Kärnä, 2022)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Stricter employment protection is associated with greater electoral support for right-wing populists, whereas unemployment is associated with greater support for left-wing populists (Bergh & Kärnä, 2022)."
+        },
+        {
+          "id": "finding-3",
+          "text": "The findings suggest that facilitating transitions between jobs may be a more promising response to right-wing populism than strengthening employment protection, though the causal mechanism requires further research (Bergh & Kärnä, 2022)."
+        }
+      ],
+      "venue": "Social Science Quarterly 103(7), 1719–1731",
+      "source": "https://doi.org/10.1111/ssqu.13227",
+      "doi": "10.1111/ssqu.13227"
+    },
+    {
       "slug": "2020-globalization-social-spending",
       "authors": "Bergh, Mirkina & Nilsson",
       "year": 2020,
@@ -32,6 +59,41 @@
       "venue": "Economics & Politics",
       "source": "https://doi.org/10.1111/ecpo.12143",
       "doi": "10.1111/ecpo.12143"
+    },
+    {
+      "slug": "2016-future-welfare-services",
+      "authors": "Bergh",
+      "year": 2016,
+      "citation_year": "2016",
+      "title": "The Future of Welfare Services: How Worried Should We Be About Wagner, Baumol and Ageing?",
+      "group": 2,
+      "topic": "The welfare state and inequality",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Baumol’s cost disease increases the relative price of welfare services but does not, by itself, make their public financing unsustainable (Bergh, 2016)."
+        },
+        {
+          "id": "finding-2",
+          "text": "The increasing demand for welfare services as incomes rise, combined with unequal income growth, may create political pressure for differences in publicly financed service quality (Bergh, 2016)."
+        },
+        {
+          "id": "finding-3",
+          "text": "Longer working lives can mitigate, but not eliminate, the demographic challenges facing Nordic welfare states during the transition to lower fertility (Bergh, 2016)."
+        },
+        {
+          "id": "finding-4",
+          "text": "Permitting private top-ups to publicly financed services may sustain political support for the welfare state, whereas having higher-income households pay twice may undermine their willingness to finance public provision (Bergh, 2016)."
+        },
+        {
+          "id": "finding-5",
+          "text": "Adding the production cost of public services to household income overlooks both differences between costs and benefits and the longer-term effect of services on market incomes (Bergh, 2016)."
+        }
+      ],
+      "venue": "Nordic Economic Policy Review",
+      "source": "https://www.ifn.se/en/publications/scientific-articles-in-english/2010-2019/2016/2016-17/",
+      "doi": null
     },
     {
       "slug": "2014-trust-welfare-states-inequality",
@@ -221,6 +283,33 @@
       "venue": "European Sociological Review",
       "source": "https://doi.org/10.1093/esr/jci024",
       "doi": "10.1093/esr/jci024"
+    },
+    {
+      "slug": "2004-upper-benefit-limits",
+      "authors": "Bergh",
+      "year": 2004,
+      "citation_year": "2004b",
+      "title": "On the Redistributive Effect of Upper Benefit Limits in Bismarckian Social Insurance",
+      "group": 2,
+      "topic": "The welfare state and inequality",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Simulations calibrated to Swedish sickness insurance indicate that benefit ceilings achieve relatively little vertical redistribution while weakening the political sustainability of earnings-related social insurance (Bergh, 2004b)."
+        },
+        {
+          "id": "finding-2",
+          "text": "An equivalent reduction in inequality can be achieved with less loss of political support by increasing the universal replacement rate or making financing more progressive (Bergh, 2004b)."
+        },
+        {
+          "id": "finding-3",
+          "text": "In the model, ceilings' main advantage over these alternatives is that they permit a lower tax ratio (Bergh, 2004b)."
+        }
+      ],
+      "venue": "Finnish Economic Papers 17(2), 73–78",
+      "source": "https://www.taloustieteellinenyhdistys.fi/fep22004/",
+      "doi": null
     },
     {
       "slug": "2004-universal-welfare-state",
@@ -477,6 +566,64 @@
       ],
       "venue": "Financial Theory and Practice",
       "source": "https://hrcak.srce.hr/file/55182",
+      "doi": null
+    },
+    {
+      "slug": "2006-swedish-welfare-state-free-lunch",
+      "authors": "Bergh",
+      "year": 2006,
+      "citation_year": "2006a",
+      "title": "Is the Swedish Welfare State a Free Lunch?",
+      "group": 3,
+      "topic": "Welfare state reform",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "The absence of a robust negative relationship between particular social transfers and economic growth does not establish that the overall welfare state has no economic costs (Bergh, 2006a)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Evaluating work incentives requires accounting for the withdrawal of means-tested benefits as well as statutory income taxes, particularly for low earners (Bergh, 2006a)."
+        },
+        {
+          "id": "finding-3",
+          "text": "Comparing employment rates alone can exaggerate Sweden’s relative performance when differences in part-time work and hours worked are ignored (Bergh, 2006a)."
+        },
+        {
+          "id": "finding-4",
+          "text": "Sweden’s market-oriented reforms from the late 1980s onwards provide a plausible explanation for the survival of a large welfare state despite high taxation (Bergh, 2006a)."
+        }
+      ],
+      "venue": "Econ Journal Watch 3(2), 210–235",
+      "source": "https://econjwatch.org/file_download/314/EJW200605.pdf?mimetype=pdf#page=3",
+      "doi": null
+    },
+    {
+      "slug": "2006-work-incentives-employment",
+      "authors": "Bergh",
+      "year": 2006,
+      "citation_year": "2006b",
+      "title": "Work Incentives and Employment Are the Wrong Explanation of Sweden’s Success",
+      "group": 3,
+      "topic": "Welfare state reform",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Sweden’s combination of means-tested social assistance and progressive income taxation produces relatively weak incentives to increase earnings at both ends of the income distribution (Bergh, 2006b)."
+        },
+        {
+          "id": "finding-2",
+          "text": "High labour taxation can encourage households to substitute unpaid own production for market-provided services, reducing measured GDP without necessarily reducing well-being (Bergh, 2006b)."
+        },
+        {
+          "id": "finding-3",
+          "text": "Sweden’s economic performance is better understood in light of improvements in institutional quality and economic freedom than by assuming its tax-and-benefit system creates unusually favourable work incentives (Bergh, 2006b)."
+        }
+      ],
+      "venue": "Econ Journal Watch 3(3), 452–460",
+      "source": "https://econjwatch.org/file_download/118/2006-09-bergh-com.pdf",
       "doi": null
     },
     {

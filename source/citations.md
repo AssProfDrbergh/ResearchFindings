@@ -2,7 +2,7 @@
 
 *Research archive, 26 December 2026*
 
-This collection covers 33 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
+This collection covers 38 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
 
 ## 1. Welfare states, redistribution, government size and reform
 
@@ -250,6 +250,44 @@ This collection covers 33 distinct published journal articles represented in the
 - Detailed regulation of core service provision can redirect competition, product differentiation and entrepreneurial activity towards less regulated peripheral activities such as marketing (Bergh & Wernberg, 2025).
 - Economic analysis of quasi-market design must distinguish productive innovation from rent-seeking and other entrepreneurial responses that exploit regulatory weaknesses without advancing the underlying policy goals (Bergh & Wernberg, 2025).
 - Restrictions on profit extraction need not resolve the unintended consequences of poorly designed quasi-markets, since they do not directly correct the incentives that generate those consequences (Bergh & Wernberg, 2025).
+
+### 38. Bergh & Kärnä (2022). Explaining the Rise of Populism in European Democracies 1980–2018: The Role of Labor Market Institutions and Inequality
+*Social Science Quarterly 103(7), 1719–1731*. [Original publication](https://doi.org/10.1111/ssqu.13227)
+
+- In a panel of 26 European democracies from 1980 to 2018, disposable-income inequality is not a robust predictor of either left- or right-wing populist voting (Bergh & Kärnä, 2022).
+- Stricter employment protection is associated with greater electoral support for right-wing populists, whereas unemployment is associated with greater support for left-wing populists (Bergh & Kärnä, 2022).
+- The findings suggest that facilitating transitions between jobs may be a more promising response to right-wing populism than strengthening employment protection, though the causal mechanism requires further research (Bergh & Kärnä, 2022).
+
+### 39. Bergh (2016). The Future of Welfare Services: How Worried Should We Be About Wagner, Baumol and Ageing?
+*Nordic Economic Policy Review*. [Original publication](https://www.ifn.se/en/publications/scientific-articles-in-english/2010-2019/2016/2016-17/)
+
+- Baumol’s cost disease increases the relative price of welfare services but does not, by itself, make their public financing unsustainable (Bergh, 2016).
+- The increasing demand for welfare services as incomes rise, combined with unequal income growth, may create political pressure for differences in publicly financed service quality (Bergh, 2016).
+- Longer working lives can mitigate, but not eliminate, the demographic challenges facing Nordic welfare states during the transition to lower fertility (Bergh, 2016).
+- Permitting private top-ups to publicly financed services may sustain political support for the welfare state, whereas having higher-income households pay twice may undermine their willingness to finance public provision (Bergh, 2016).
+- Adding the production cost of public services to household income overlooks both differences between costs and benefits and the longer-term effect of services on market incomes (Bergh, 2016).
+
+### 40. Bergh (2004b). On the Redistributive Effect of Upper Benefit Limits in Bismarckian Social Insurance
+*Finnish Economic Papers 17(2), 73–78*. [Original publication](https://www.taloustieteellinenyhdistys.fi/fep22004/)
+
+- Simulations calibrated to Swedish sickness insurance indicate that benefit ceilings achieve relatively little vertical redistribution while weakening the political sustainability of earnings-related social insurance (Bergh, 2004b).
+- An equivalent reduction in inequality can be achieved with less loss of political support by increasing the universal replacement rate or making financing more progressive (Bergh, 2004b).
+- In the model, ceilings' main advantage over these alternatives is that they permit a lower tax ratio (Bergh, 2004b).
+
+### 41. Bergh (2006a). Is the Swedish Welfare State a Free Lunch?
+*Econ Journal Watch 3(2), 210–235*. [Original publication](https://econjwatch.org/file_download/314/EJW200605.pdf?mimetype=pdf#page=3)
+
+- The absence of a robust negative relationship between particular social transfers and economic growth does not establish that the overall welfare state has no economic costs (Bergh, 2006a).
+- Evaluating work incentives requires accounting for the withdrawal of means-tested benefits as well as statutory income taxes, particularly for low earners (Bergh, 2006a).
+- Comparing employment rates alone can exaggerate Sweden’s relative performance when differences in part-time work and hours worked are ignored (Bergh, 2006a).
+- Sweden’s market-oriented reforms from the late 1980s onwards provide a plausible explanation for the survival of a large welfare state despite high taxation (Bergh, 2006a).
+
+### 42. Bergh (2006b). Work Incentives and Employment Are the Wrong Explanation of Sweden’s Success
+*Econ Journal Watch 3(3), 452–460*. [Original publication](https://econjwatch.org/file_download/118/2006-09-bergh-com.pdf)
+
+- Sweden’s combination of means-tested social assistance and progressive income taxation produces relatively weak incentives to increase earnings at both ends of the income distribution (Bergh, 2006b).
+- High labour taxation can encourage households to substitute unpaid own production for market-provided services, reducing measured GDP without necessarily reducing well-being (Bergh, 2006b).
+- Sweden’s economic performance is better understood in light of improvements in institutional quality and economic freedom than by assuming its tax-and-benefit system creates unusually favourable work incentives (Bergh, 2006b).
 
 ## 5. Working papers (not counted as published journal articles)
 
