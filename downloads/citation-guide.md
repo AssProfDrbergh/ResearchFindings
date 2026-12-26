@@ -1,6 +1,6 @@
 # Suggested citations – Andreas Bergh
 
-This selected collection contains 37 distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.
+This selected collection contains 36 distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.
 
 ## 1. Welfare states, redistribution, government size and reform
 
@@ -250,11 +250,6 @@ This selected collection contains 37 distinct works. Suggested sentences are par
 - Restrictions on profit extraction need not resolve the unintended consequences of poorly designed quasi-markets, since they do not directly correct the incentives that generate those consequences (Bergh & Wernberg, 2025).
 
 ## 5. Working papers (not counted as published journal articles)
-
-### 34. Bergh (2006). Explaining Welfare State Survival: The Role of Economic Freedom and Globalization
-*Ratio Working Paper* No. 101. [Source](https://ratio.se/en/publications/working-paper-101-explaining-welfare-state-survival-role-economic-freedom-globalization)
-
-- Scandinavian welfare states increased economic freedom and international openness more substantially than comparable affluent economies while retaining large public sectors, challenging the view that market liberalisation and globalisation necessarily threaten welfare-state survival (Bergh, 2006).
 
 ### 35. Bergh (2013). Topping Up and the Political Support for Social Insurance
 *IFN Working Paper* No. 993. [Source](https://www.ifn.se/en/publications/working-papers/2011-2020/2013/993/)
