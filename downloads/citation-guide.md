@@ -1,8 +1,6 @@
 # Suggested citations – Andreas Bergh
 
-*Research archive, 26 December 2026*
-
-This collection covers 33 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
+This selected collection contains 37 distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.
 
 ## 1. Welfare states, redistribution, government size and reform
 
@@ -265,8 +263,6 @@ This collection covers 33 distinct published journal articles represented in the
 - When private supplementary insurance is available, political support for the public income insurance scheme is weakly decreasing in its replacement rate, implying that lower public replacement rates combined with topping up can be politically sustainable (Bergh, 2013).
 
 ## 6. Additional material from the folder
-
-The following are useful separate references, not additional journal articles. The 2010 teaching slides are not treated as an independent research publication.
 
 ### Bergh (2015). Den kapitalistiska välfärdsstaten
 *Studentlitteratur*, fourth edition. [Original publication](https://www.ifn.se/publikationer/bocker/2010-2017/2015/den-kapitalistiska-valfardsstaten/)

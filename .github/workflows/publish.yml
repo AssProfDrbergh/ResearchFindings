@@ -1,0 +1,127 @@
+name: Manage papers and publish guide
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Publish unchanged, hide a paper, or restore a paper"
+        required: true
+        type: choice
+        default: publish
+        options:
+          - publish
+          - hide
+          - restore
+      paper:
+        description: "Publication (ignored for publish)"
+        required: true
+        type: choice
+        default: "(Select a publication)"
+        options:
+          - "(Select a publication)"
+          - "The Universal Welfare State: Theory and the Case of Sweden"
+          - "On the Counterfactual Problem of Welfare State Research: How Can We Measure Redistribution?"
+          - "On Inter- and Intra-Individual Redistribution of the Welfare State"
+          - "Explaining the Survival of the Swedish Welfare State: Maintaining Political Support Through Incremental Change"
+          - "Hur blev Sverige rikt och jämlikt?"
+          - "Liberalization without Retrenchment: Understanding the Consensus on Swedish Welfare State Reforms"
+          - "Government Size and Growth: A Survey and Interpretation of the Evidence"
+          - "What Are the Policy Lessons from Sweden? On the Rise, Fall and Revival of a Capitalist Welfare State"
+          - "Hayekian Welfare States: Explaining the Coexistence of Economic Freedom and Big Government"
+          - "The Compensation Hypothesis Revisited and Reversed"
+          - "Retrenchment Without Liberalisation: Making Sense of Sweden's Shift Away From Consensual and Evidence-Based Politics"
+          - "Do Liberalization and Globalization Increase Income Inequality?"
+          - "Globalization and Institutional Quality—A Panel Data Analysis"
+          - "Is Globalization Reducing Absolute Poverty?"
+          - "When More Poor Means Less Poverty: On Income Inequality and Purchasing Power"
+          - "Can Social Spending Cushion the Inequality Effect of Globalization?"
+          - "Does Economic Freedom Boost Growth for Everyone?"
+          - "Elite Participation as a Measure of Global Development"
+          - "Historical Trust Levels Predict the Current Size of the Welfare State"
+          - "Trust, Welfare States and Income Equality: Sorting Out the Causality"
+          - "A Sticky Trait: Social Trust Among Swedish Expatriates in Countries with Varying Institutional Quality"
+          - "Measuring Institutional Quality in Ancient Athens"
+          - "More Politicians, More Corruption: Evidence from Swedish Municipalities"
+          - "A Critical Note on the Theory of Inequity Aversion"
+          - "Mine or Ours? Unintended Framing Effects in Dictator Games"
+          - "Higher Education Policy, Enrollment, and Income Inequality"
+          - "Higher Education, Elite Institutions and Inequality"
+          - "Explaining the Labor Market Gaps Between Immigrants and Natives in the OECD"
+          - "Are OECD Policy Recommendations for Public Sector Reform Biased Against Welfare States? Evidence from a New Database"
+          - "Riskerar kommunernas tillväxtpolitik att göra mer skada än nytta?"
+          - "Inkomstutveckling för människor från glesbygd och storstad"
+          - "Municipally Owned Corporations in Sweden: A Cautionary Tale"
+          - "Stress Testing a Quasi-Market: Unintended Consequences of the Swedish School Voucher System"
+          - "Explaining Welfare State Survival: The Role of Economic Freedom and Globalization"
+          - "Topping Up and the Political Support for Social Insurance"
+          - "Den kapitalistiska välfärdsstaten"
+          - "Vad hände med Sveriges reformförmåga?"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-guide-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out current main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update visibility
+        if: github.event_name == 'workflow_dispatch' && inputs.action != 'publish'
+        env:
+          REQUESTED_ACTION: ${{ inputs.action }}
+          PUBLICATION: ${{ inputs.paper }}
+          REQUESTER: ${{ github.actor }}
+        run: |
+          if [ "${REQUESTER,,}" != "assprofdrbergh" ]; then
+            echo "Only the repository owner may change publication visibility."
+            exit 1
+          fi
+          python3 scripts/manage.py "$REQUESTED_ACTION" "$PUBLICATION"
+      - name: Build and verify public files
+        run: |
+          python3 scripts/build.py --out _site
+          python3 scripts/check.py _site
+      - name: Save visibility change
+        if: github.event_name == 'workflow_dispatch' && inputs.action != 'publish'
+        run: |
+          # Keep the tracked static copy synchronized, too.
+          cp _site/index.html _site/about.html _site/sitemap.xml .
+          rsync -a --delete _site/papers/ papers/
+          rsync -a --delete _site/downloads/ downloads/
+          if ! git diff --quiet -- source/hidden-papers.json index.html about.html sitemap.xml papers downloads; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A -- source/hidden-papers.json index.html about.html sitemap.xml papers downloads
+            git commit -m "Update publication visibility"
+            git push origin HEAD:main
+          fi
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy public guide
+        id: deployment
+        uses: actions/deploy-pages@v4

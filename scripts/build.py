@@ -14,6 +14,8 @@ HOMEPAGE = "https://sites.google.com/view/andreasbergh/home"
 PROFILE = "https://portal.research.lu.se/en/persons/andreas-bergh/"
 IFN = "https://www.ifn.se/forskare/ifn-forskare/andreas-bergh/"
 CV = "https://drbergh.substack.com/p/cv"
+MANAGE = "https://github.com/AssProfDrbergh/ResearchFindings/actions/workflows/publish.yml"
+HIDDEN = ROOT / "source" / "hidden-papers.json"
 UPDATED = "2026-12-26"
 
 GROUPS = {
@@ -66,6 +68,39 @@ def parse():
         raise ValueError("Duplicate publication URL")
     return papers
 
+def hidden_slugs(papers):
+    hidden = json.loads(HIDDEN.read_text(encoding="utf-8"))
+    if not isinstance(hidden, list) or not all(isinstance(s, str) for s in hidden):
+        raise ValueError("hidden-papers.json must contain a list of publication slugs")
+    if len(set(hidden)) != len(hidden) or not set(hidden) <= {p["slug"] for p in papers}:
+        raise ValueError("Unknown or duplicate hidden publication")
+    return set(hidden)
+
+def public_markdown(papers):
+    # Recreate from the original Markdown blocks, retaining source notes.
+    titles = {p["title"] for p in papers}
+    chunks = ["# Suggested citations – Andreas Bergh", "",
+              f"This selected collection contains {len(papers)} distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.", ""]
+    current_section = None
+    emitted_section = None
+    include = False
+    for line in MD.read_text(encoding="utf-8").splitlines():
+        if re.match(r"^## (\d+)\.", line):
+            current_section = line
+            include = False
+        elif line.startswith("### "):
+            heading = re.sub(r"^\d+\.\s+", "", line[4:])
+            match = re.match(r"(.+?) \((\d{4}[a-z]?)\)\. (.+)$", heading)
+            include = bool(match and match.group(3) in titles)
+            if include and current_section != emitted_section:
+                chunks.extend([current_section, ""])
+                emitted_section = current_section
+            if include:
+                chunks.append(line)
+        elif include:
+            chunks.append(line)
+    return "\n".join(chunks).rstrip() + "\n"
+
 def meta(title, description, prefix, canonical, preview, about=None):
     obj = {"@context": "https://schema.org", "@type": "WebPage", "name": title,
            "description": description, "url": canonical, "dateModified": UPDATED,
@@ -83,7 +118,7 @@ def header(prefix, preview):
     badge = '<div class="preview-banner">Private review · not published on GitHub Pages yet</div>' if preview else ''
     return f'''<body>{badge}<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="{prefix}index.html"><span class="monogram">AB</span><span>Andreas Bergh<small>Research findings</small></span></a>
-<nav aria-label="Main navigation"><a href="{prefix}index.html#publications">Publications</a><a href="{prefix}about.html">About this guide</a><a href="{CV}">CV</a></nav></div></header>'''
+<nav aria-label="Main navigation"><a href="{prefix}index.html#publications">Publications</a><a href="{prefix}about.html">About this guide</a><a href="{CV}">CV</a><a href="{MANAGE}" title="Manage visibility (GitHub repository owner)">Manage papers</a></nav></div></header>'''
 
 def footer(prefix):
     return f'''<footer><div class="footer-inner"><p><strong>Andreas Bergh</strong><br>Associate professor of economics · Lund University &amp; IFN</p>
@@ -147,13 +182,24 @@ def about_page(papers, preview):
 <main class="detail" id="main"><nav class="crumb"><a href="index.html">Research findings</a><span>/</span><span>About</span></nav>
 <h1>About this guide</h1><p class="lede">A reading and citation aid for selected research by Andreas Bergh and co-authors.</p>
 <h2>How to cite</h2><p>Each finding is written as a standalone suggested sentence. Use the original publication as the reference in your bibliography, following the DOI or publication link. The sentences are paraphrases, not quotations. The year suffixes distinguish works within this guide; adapt them to your own bibliography.</p>
-<h2>What is included?</h2><p>{len(papers)} distinct works, including journal articles, two working papers, a book and a report. This is a selected collection and does not replace the full <a href="{IFN}">IFN publication list</a> or the <a href="{CV}">CV</a>.</p>
+<h2>What is included?</h2><p>{len(papers)} distinct works, including the publication types currently selected for the guide. This is a selected collection and does not replace the full <a href="{IFN}">IFN publication list</a> or the <a href="{CV}">CV</a>.</p>
 <h2>Research integrity</h2><p>The guide distinguishes theoretical results, associations, historical interpretations and causal evidence. It is not a new paper, independent validation of results, or a substitute for reading the sources. The original article is authoritative; any source-specific note is shown alongside the relevant claim.</p>
 <h2>Author</h2><p>Andreas Bergh is an associate professor of economics at Lund University and a fellow at IFN. See his <a href="{HOMEPAGE}">homepage</a>, <a href="{PROFILE}">Lund research profile</a> and <a href="{ORCID}">ORCID</a> for more information.</p>
 <h2>Download</h2><p><a href="downloads/citation-guide.md" download>Markdown guide</a> · <a href="downloads/findings.csv" download>CSV</a> · <a href="downloads/findings.json" download>JSON</a>. Last updated 26 December 2026.</p></main>'''+footer("")
 
 def build(out, preview):
-    papers=parse(); out.mkdir(parents=True,exist_ok=True)
+    all_papers=parse()
+    hidden=hidden_slugs(all_papers)
+    papers=[p for p in all_papers if p["slug"] not in hidden]
+    if not papers:
+        raise ValueError("At least one work must remain published")
+    out.mkdir(parents=True,exist_ok=True)
+    # Delete only stale generated paper directories with known publication slugs.
+    for p in all_papers:
+        if p["slug"] in hidden:
+            stale = out / "papers" / p["slug"]
+            if stale.exists():
+                shutil.rmtree(stale)
     shutil.copytree(ROOT/"assets",out/"assets",dirs_exist_ok=True)
     (out/"index.html").write_text(home(papers,preview),encoding="utf-8")
     (out/"about.html").write_text(about_page(papers,preview),encoding="utf-8")
@@ -161,7 +207,7 @@ def build(out, preview):
         d=out/"papers"/p["slug"]; d.mkdir(parents=True,exist_ok=True)
         (d/"index.html").write_text(detail(p,preview),encoding="utf-8")
     downloads=out/"downloads";downloads.mkdir(exist_ok=True)
-    shutil.copyfile(MD, downloads/"citation-guide.md")
+    (downloads/"citation-guide.md").write_text(public_markdown(papers),encoding="utf-8")
     (downloads/"findings.json").write_text(json.dumps({"updated":UPDATED,"note":"Suggested paraphrases; cite original work.","works":papers},ensure_ascii=False,indent=2),encoding="utf-8")
     with (downloads/"findings.csv").open("w",encoding="utf-8",newline="") as f:
         cols=["authors","year","citation_year","title","venue","kind","topic","source","doi","url","finding","source_locator","source_note"]
