@@ -677,6 +677,29 @@
       "doi": "10.1111/1467-9477.12191"
     },
     {
+      "slug": "2016-globalization-poverty-institutional-quality",
+      "authors": "Bergh, Mirkina & Nilsson",
+      "year": 2016,
+      "citation_year": "2016",
+      "title": "Do the Poor Benefit from Globalization Regardless of Institutional Quality?",
+      "group": 4,
+      "topic": "Development & globalization",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "The poverty-reducing association of globalization is stronger in countries with weaker institutions, suggesting that globalization can substitute for institutional quality rather than requiring it (Bergh et al., 2016)."
+        },
+        {
+          "id": "finding-2",
+          "text": "In particular, international information flows are most strongly associated with declining absolute poverty where corruption is widespread, democratic accountability is weak or governments are unstable (Bergh et al., 2016)."
+        }
+      ],
+      "venue": "Applied Economics Letters 23(10), 708–712",
+      "source": "https://doi.org/10.1080/13504851.2015.1102835",
+      "doi": "10.1080/13504851.2015.1102835"
+    },
+    {
       "slug": "2014-globalization-institutional-quality",
       "authors": "Bergh, Mirkina & Nilsson",
       "year": 2014,
@@ -783,6 +806,33 @@
       "venue": "European Journal of Political Economy",
       "source": "https://doi.org/10.1016/j.ejpoleco.2010.03.002",
       "doi": "10.1016/j.ejpoleco.2010.03.002"
+    },
+    {
+      "slug": "2010-globalization-life-expectancy",
+      "authors": "Bergh & Nilsson",
+      "year": 2010,
+      "citation_year": "2010b",
+      "title": "Good for Living? On the Relation Between Globalization and Life Expectancy",
+      "group": 4,
+      "topic": "Development & globalization",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Economic globalization is robustly positively associated with life expectancy in a panel of 92 countries from 1970 to 2005, including when the analysis is restricted to low-income countries (Bergh & Nilsson, 2010b)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Unlike economic globalization, the social and political dimensions of globalization display no consistently positive association with life expectancy (Bergh & Nilsson, 2010b)."
+        },
+        {
+          "id": "finding-3",
+          "text": "The estimates imply that Uganda’s increase in economic globalization between 1970 and 2005 was associated with approximately two to three additional years of life expectancy, illustrating the potential magnitude of the relationship (Bergh & Nilsson, 2010b)."
+        }
+      ],
+      "venue": "World Development 38(9), 1191–1203",
+      "source": "https://doi.org/10.1016/j.worlddev.2010.02.020",
+      "doi": "10.1016/j.worlddev.2010.02.020"
     },
     {
       "slug": "2024-municipally-owned-corporations",
@@ -1051,6 +1101,33 @@
       "doi": "10.1111/j.1467-6419.2011.00697.x"
     },
     {
+      "slug": "2010-government-size-growth-freedom-globalization",
+      "authors": "Bergh & Karlsson",
+      "year": 2010,
+      "citation_year": "2010",
+      "title": "Government Size and Growth: Accounting for Economic Freedom and Globalization",
+      "group": 7,
+      "topic": "Growth",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "In a panel of affluent countries from 1970 to 2005, government size measured by tax revenue as a share of GDP is negatively associated with economic growth (Bergh & Karlsson, 2010)."
+        },
+        {
+          "id": "finding-2",
+          "text": "High-tax countries experienced above-average increases in economic freedom and globalization, suggesting that openness and market-oriented reforms may mitigate the growth costs associated with large government (Bergh & Karlsson, 2010)."
+        },
+        {
+          "id": "finding-3",
+          "text": "In the rich-country sample, the negative association between government size and growth becomes more robust when controlling for inflation, unemployment, exports and freedom to trade (Bergh & Karlsson, 2010)."
+        }
+      ],
+      "venue": "Public Choice 142, 195–213",
+      "source": "https://doi.org/10.1007/s11127-009-9484-1",
+      "doi": "10.1007/s11127-009-9484-1"
+    },
+    {
       "slug": "2017-immigrant-labor-market-gaps",
       "authors": "Bergh",
       "year": 2017,
@@ -1080,6 +1157,64 @@
       "venue": "Migration Letters",
       "source": "https://migrationletters.com/index.php/ml/article/view/330",
       "doi": null
+    },
+    {
+      "slug": "2021-sharing-economy-capitalism",
+      "authors": "Bergh, Funcke & Wernberg",
+      "year": 2021,
+      "citation_year": "2021",
+      "title": "The Sharing Economy: Definition, Measurement and Its Relationship to Capitalism",
+      "group": 9,
+      "topic": "The sharing economy, technology and entrepreneurship",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "The sharing economy can be defined by three features: decentralized supply, ad hoc matching and microtransactions, without excluding profit-seeking or monetary exchange (Bergh et al., 2021)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Clickstream data from 2016–2017 reveal a highly concentrated sharing economy: six percent of the identified services accounted for 90 percent of observed web traffic (Bergh et al., 2021)."
+        },
+        {
+          "id": "finding-3",
+          "text": "Across 114 countries, high-speed internet access is the strongest correlate of sharing economy usage, while greater regulatory freedom is also positively associated with usage after controlling for income and infrastructure (Bergh et al., 2021)."
+        },
+        {
+          "id": "finding-4",
+          "text": "Sharing economy services complement rather than replace capitalist enterprise, enabling new entrepreneurial activities through digital technology (Bergh et al., 2021)."
+        }
+      ],
+      "venue": "International Review of Entrepreneurship 19(1), 69–92",
+      "source": "https://www.senatehall.com/entrepreneurship?article=679",
+      "doi": null
+    },
+    {
+      "slug": "2020-social-trust-sharing-economy",
+      "authors": "Bergh & Funcke",
+      "year": 2020,
+      "citation_year": "2020",
+      "title": "Social Trust and Sharing Economy Size: Country-Level Evidence from Home Sharing Services",
+      "group": 9,
+      "topic": "The sharing economy, technology and entrepreneurship",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Although raw correlations between social trust and the penetration of home-sharing platforms are positive, the association becomes negative when broadband access is taken into account (Bergh & Funcke, 2020)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Economic openness and access to broadband are positively associated with the penetration of Airbnb and Flipkey across countries (Bergh & Funcke, 2020)."
+        },
+        {
+          "id": "finding-3",
+          "text": "The findings suggest that reputation systems, platform rules and third-party enforcement enable trust-intensive transactions even in societies with low generalized social trust (Bergh & Funcke, 2020)."
+        }
+      ],
+      "venue": "Applied Economics Letters 27(19), 1592–1595",
+      "source": "https://doi.org/10.1080/13504851.2019.1701180",
+      "doi": "10.1080/13504851.2019.1701180"
     },
     {
       "slug": "2015-capitalist-welfare-state-book",

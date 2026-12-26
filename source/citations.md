@@ -2,7 +2,7 @@
 
 *Research archive, 26 December 2026*
 
-This collection covers 38 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
+This collection covers 43 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
 
 ## 1. Welfare states, redistribution, government size and reform
 
@@ -288,6 +288,41 @@ This collection covers 38 distinct published journal articles represented in the
 - Sweden’s combination of means-tested social assistance and progressive income taxation produces relatively weak incentives to increase earnings at both ends of the income distribution (Bergh, 2006b).
 - High labour taxation can encourage households to substitute unpaid own production for market-provided services, reducing measured GDP without necessarily reducing well-being (Bergh, 2006b).
 - Sweden’s economic performance is better understood in light of improvements in institutional quality and economic freedom than by assuming its tax-and-benefit system creates unusually favourable work incentives (Bergh, 2006b).
+
+### 43. Bergh & Karlsson (2010). Government Size and Growth: Accounting for Economic Freedom and Globalization
+*Public Choice 142, 195–213*. [Original publication](https://doi.org/10.1007/s11127-009-9484-1)
+
+- In a panel of affluent countries from 1970 to 2005, government size measured by tax revenue as a share of GDP is negatively associated with economic growth (Bergh & Karlsson, 2010).
+- High-tax countries experienced above-average increases in economic freedom and globalization, suggesting that openness and market-oriented reforms may mitigate the growth costs associated with large government (Bergh & Karlsson, 2010).
+- In the rich-country sample, the negative association between government size and growth becomes more robust when controlling for inflation, unemployment, exports and freedom to trade (Bergh & Karlsson, 2010).
+
+### 44. Bergh & Nilsson (2010b). Good for Living? On the Relation Between Globalization and Life Expectancy
+*World Development 38(9), 1191–1203*. [Original publication](https://doi.org/10.1016/j.worlddev.2010.02.020)
+
+- Economic globalization is robustly positively associated with life expectancy in a panel of 92 countries from 1970 to 2005, including when the analysis is restricted to low-income countries (Bergh & Nilsson, 2010b).
+- Unlike economic globalization, the social and political dimensions of globalization display no consistently positive association with life expectancy (Bergh & Nilsson, 2010b).
+- The estimates imply that Uganda’s increase in economic globalization between 1970 and 2005 was associated with approximately two to three additional years of life expectancy, illustrating the potential magnitude of the relationship (Bergh & Nilsson, 2010b).
+
+### 45. Bergh, Mirkina & Nilsson (2016). Do the Poor Benefit from Globalization Regardless of Institutional Quality?
+*Applied Economics Letters 23(10), 708–712*. [Original publication](https://doi.org/10.1080/13504851.2015.1102835)
+
+- The poverty-reducing association of globalization is stronger in countries with weaker institutions, suggesting that globalization can substitute for institutional quality rather than requiring it (Bergh et al., 2016).
+- In particular, international information flows are most strongly associated with declining absolute poverty where corruption is widespread, democratic accountability is weak or governments are unstable (Bergh et al., 2016).
+
+### 46. Bergh, Funcke & Wernberg (2021). The Sharing Economy: Definition, Measurement and Its Relationship to Capitalism
+*International Review of Entrepreneurship 19(1), 69–92*. [Original publication](https://www.senatehall.com/entrepreneurship?article=679)
+
+- The sharing economy can be defined by three features: decentralized supply, ad hoc matching and microtransactions, without excluding profit-seeking or monetary exchange (Bergh et al., 2021).
+- Clickstream data from 2016–2017 reveal a highly concentrated sharing economy: six percent of the identified services accounted for 90 percent of observed web traffic (Bergh et al., 2021).
+- Across 114 countries, high-speed internet access is the strongest correlate of sharing economy usage, while greater regulatory freedom is also positively associated with usage after controlling for income and infrastructure (Bergh et al., 2021).
+- Sharing economy services complement rather than replace capitalist enterprise, enabling new entrepreneurial activities through digital technology (Bergh et al., 2021).
+
+### 47. Bergh & Funcke (2020). Social Trust and Sharing Economy Size: Country-Level Evidence from Home Sharing Services
+*Applied Economics Letters 27(19), 1592–1595*. [Original publication](https://doi.org/10.1080/13504851.2019.1701180)
+
+- Although raw correlations between social trust and the penetration of home-sharing platforms are positive, the association becomes negative when broadband access is taken into account (Bergh & Funcke, 2020).
+- Economic openness and access to broadband are positively associated with the penetration of Airbnb and Flipkey across countries (Bergh & Funcke, 2020).
+- The findings suggest that reputation systems, platform rules and third-party enforcement enable trust-intensive transactions even in societies with low generalized social trust (Bergh & Funcke, 2020).
 
 ## 5. Working papers (not counted as published journal articles)
 

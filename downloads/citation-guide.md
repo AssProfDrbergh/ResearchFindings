@@ -1,6 +1,6 @@
 # Suggested citations – Andreas Bergh
 
-This selected collection contains 41 distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.
+This selected collection contains 46 distinct works. Suggested sentences are paraphrases, not quotations. Cite the original publications; year suffixes distinguish works within this guide.
 
 ## Populism
 
@@ -186,27 +186,33 @@ This selected collection contains 41 distinct works. Suggested sentences are par
 - The conventional compensation hypothesis is challenged by evidence that economically open countries are not systematically more volatile and that openness does not unambiguously strengthen voters' demand for social protection (Bergh, 2021).
 - An alternative interpretation of the compensation hypothesis is that international trade helps high-tax, high-wage welfare states retain the benefits of affordable goods produced in lower-wage economies despite their comparatively compressed domestic wage distributions (Bergh, 2021).
 
-### 25. Bergh, Mirkina & Nilsson (2014). Globalization and Institutional Quality—A Panel Data Analysis
+### 25. Bergh, Mirkina & Nilsson (2016). Do the Poor Benefit from Globalization Regardless of Institutional Quality?
+*Applied Economics Letters 23(10), 708–712*. [Original publication](https://doi.org/10.1080/13504851.2015.1102835)
+
+- The poverty-reducing association of globalization is stronger in countries with weaker institutions, suggesting that globalization can substitute for institutional quality rather than requiring it (Bergh et al., 2016).
+- In particular, international information flows are most strongly associated with declining absolute poverty where corruption is widespread, democratic accountability is weak or governments are unstable (Bergh et al., 2016).
+
+### 26. Bergh, Mirkina & Nilsson (2014). Globalization and Institutional Quality—A Panel Data Analysis
 *Oxford Development Studies*. [DOI](https://doi.org/10.1080/13600818.2014.884555)
 
 - Economic globalisation is associated with improved control of corruption in high-income countries but not systematically in developing countries, suggesting that institutional consequences of openness depend on the receiving country's level of development (Bergh et al., 2014).
 - The negative association between globalisation and institutional quality found in poorer economies is weak where natural resource rents are absent and is sensitive to controlling for past institutional quality, limiting a causal interpretation (Bergh et al., 2014).
 
-### 26. Bergh & Nilsson (2014a). Is Globalization Reducing Absolute Poverty?
+### 27. Bergh & Nilsson (2014a). Is Globalization Reducing Absolute Poverty?
 *World Development*. [DOI](https://doi.org/10.1016/j.worlddev.2014.04.007)
 
 - In a panel of 114 countries between 1983 and 2007, greater globalisation is associated with lower absolute poverty across alternative econometric specifications, including two instrumental-variable strategies (Bergh & Nilsson, 2014a).
 - Lower trade restrictions and greater cross-border information flows are particularly robust correlates of poverty reduction, even after controlling for GDP per capita (Bergh & Nilsson, 2014a).
 - Growth alone may understate the poverty-reducing consequences of globalisation because some dimensions of global integration remain associated with poverty reduction conditional on average income (Bergh & Nilsson, 2014a).
 
-### 27. Bergh & Nilsson (2014b). When More Poor Means Less Poverty: On Income Inequality and Purchasing Power
+### 28. Bergh & Nilsson (2014b). When More Poor Means Less Poverty: On Income Inequality and Purchasing Power
 *Southern Economic Journal*. [DOI](https://doi.org/10.4284/0038-4038-2013.008)
 
 - A larger market for low-cost goods can raise the profitability of supplying products targeted at poorer consumers, implying that higher income inequality can under certain conditions increase their purchasing power (Bergh & Nilsson, 2014b).
 - Cross-country evidence associates higher income inequality with greater affordability of rice and Big Macs, but not bread, with the main results surviving first-difference and instrumental-variable specifications (Bergh & Nilsson, 2014b).
 - Distributional analysis based on income or consumption expenditure alone can miss changes in economic well-being arising from the prices of goods disproportionately purchased by poor households (Bergh & Nilsson, 2014b).
 
-### 28. Bergh & Nilsson (2010). Do Liberalization and Globalization Increase Income Inequality?
+### 29. Bergh & Nilsson (2010). Do Liberalization and Globalization Increase Income Inequality?
 *European Journal of Political Economy*. [DOI](https://doi.org/10.1016/j.ejpoleco.2010.03.002)
 
 - Trade liberalisation is robustly associated with higher within-country income inequality in a panel of approximately 80 countries, including specifications addressing potential endogeneity (Bergh & Nilsson, 2010).
@@ -214,30 +220,37 @@ This selected collection contains 41 distinct works. Suggested sentences are par
 - The inequality-increasing associations of economic liberalisation are concentrated in relatively affluent countries, whereas the association between social globalisation and inequality is more pronounced in lower- and middle-income countries (Bergh & Nilsson, 2010).
 - Improvements in monetary stability and legal institutions are not robustly associated with higher income inequality, suggesting that different dimensions of economic freedom have different distributional consequences (Bergh & Nilsson, 2010).
 
+### 30. Bergh & Nilsson (2010b). Good for Living? On the Relation Between Globalization and Life Expectancy
+*World Development 38(9), 1191–1203*. [Original publication](https://doi.org/10.1016/j.worlddev.2010.02.020)
+
+- Economic globalization is robustly positively associated with life expectancy in a panel of 92 countries from 1970 to 2005, including when the analysis is restricted to low-income countries (Bergh & Nilsson, 2010b).
+- Unlike economic globalization, the social and political dimensions of globalization display no consistently positive association with life expectancy (Bergh & Nilsson, 2010b).
+- The estimates imply that Uganda’s increase in economic globalization between 1970 and 2005 was associated with approximately two to three additional years of life expectancy, illustrating the potential magnitude of the relationship (Bergh & Nilsson, 2010b).
+
 ## Corruption & Local government
 
-### 29. Bergh & Erlingsson (2024). Municipally Owned Corporations in Sweden: A Cautionary Tale
+### 31. Bergh & Erlingsson (2024). Municipally Owned Corporations in Sweden: A Cautionary Tale
 *Public Money & Management*. [DOI](https://doi.org/10.1080/09540962.2023.2270272)
 
 - Corporatisation of municipal services may improve fiscal performance and organisational flexibility while weakening transparency and democratic accountability through more complex governance arrangements (Bergh & Erlingsson, 2024).
 - Swedish experience illustrates how municipally owned corporations operating alongside private firms can create competition-neutrality problems and additional opportunities for preferential treatment, strategic tax planning and controversial sponsorship (Bergh & Erlingsson, 2024).
 - When elected politicians also serve as corporate board members, the potential conflict between their duties to the corporation and their responsibility to the electorate complicates democratic accountability (Bergh & Erlingsson, 2024).
 
-### 30. Bergh & Nordin (2022). Inkomstutveckling för människor från glesbygd och storstad
+### 32. Bergh & Nordin (2022). Inkomstutveckling för människor från glesbygd och storstad
 *Ekonomisk Debatt*. [Original publication](https://www.nationalekonomi.se/artikel/inkomstutveckling-manniskor-fran-glesbygd-och-storstad/)
 
 - When geographic income differences are studied longitudinally by individuals' place of upbringing rather than their current residence, Sweden's rural-urban income gap is smaller and shows no unambiguous widening over time (Bergh & Nordin, 2022).
 - Individuals who move away from rural areas tend to keep pace with national average income growth, while those who remain behind increasingly lag the national average (Bergh & Nordin, 2022).
 - The strong income performance of metropolitan areas partly reflects the inflow of workers from other regions, illustrating why place-based income growth should not be interpreted as a causal return to urban residence (Bergh & Nordin, 2022).
 
-### 31. Bergh & Erlingsson (2019). Riskerar kommunernas tillväxtpolitik att göra mer skada än nytta?
+### 33. Bergh & Erlingsson (2019). Riskerar kommunernas tillväxtpolitik att göra mer skada än nytta?
 *Ekonomisk Debatt*. [Original publication](https://www.ifn.se/media/l1xfkhub/s%C3%A4rtryck2019-21.pdf)
 
 - Individually rational efforts by municipalities to attract firms and residents may be collectively inefficient when they compete for the same mobile economic activity (Bergh & Erlingsson, 2019).
 - Decentralised growth policies can foster experimentation and learning, but only if municipalities evaluate their initiatives and disseminate evidence of both successful and unsuccessful policies (Bergh & Erlingsson, 2019).
 - Municipal place marketing and sponsorship may divert resources from core public services while generating gains for one municipality primarily at the expense of another (Bergh & Erlingsson, 2019).
 
-### 32. Bergh, Fink & Öhrvall (2017). More Politicians, More Corruption: Evidence from Swedish Municipalities
+### 34. Bergh, Fink & Öhrvall (2017). More Politicians, More Corruption: Evidence from Swedish Municipalities
 *Public Choice*. [DOI](https://doi.org/10.1007/s11127-017-0458-4)
 
 - Survey evidence from Swedish municipalities reveals non-trivial reported corruption problems even in a country with a strong international reputation for public integrity (Bergh, Fink & Öhrvall, 2017).
@@ -246,27 +259,27 @@ This selected collection contains 41 distinct works. Suggested sentences are par
 
 ## Institutions and social norms
 
-### 33. Bergh & Wichardt (2022). Mine or Ours? Unintended Framing Effects in Dictator Games
+### 35. Bergh & Wichardt (2022). Mine or Ours? Unintended Framing Effects in Dictator Games
 *Rationality and Society*. [DOI](https://doi.org/10.1177/10434631211073326)
 
 - In a classroom dictator-game experiment, framing the decision as generous giving rather than the distribution of resources reduced the average amount allocated to the recipient from 52% to 35% (Bergh & Wichardt, 2022).
 - Small changes in otherwise standard experimental instructions can alter perceived entitlement and ownership, and consequently behaviour, even without requiring participants to earn the resources (Bergh & Wichardt, 2022).
 - Differences in dictator-game giving across studies may partly reflect unreported variation in instructions and the sharing norms these instructions evoke, rather than stable differences in intrinsic inequality aversion (Bergh & Wichardt, 2022).
 
-### 34. Bergh & Öhrvall (2018). A Sticky Trait: Social Trust Among Swedish Expatriates in Countries with Varying Institutional Quality
+### 36. Bergh & Öhrvall (2018). A Sticky Trait: Social Trust Among Swedish Expatriates in Countries with Varying Institutional Quality
 *Journal of Comparative Economics*. [DOI](https://doi.org/10.1016/j.jce.2018.06.002)
 
 - Among Swedish expatriates, longer exposure to countries characterised by corruption and weak rule of law is associated with lower social trust, but this relationship is driven by those who emigrated at age 30 or younger (Bergh & Öhrvall, 2018).
 - Expatriates who left Sweden after age 30 display remarkably stable trust regardless of the quality of institutions in their destination country or the duration of their stay, consistent with social trust becoming relatively stable in adulthood (Bergh & Öhrvall, 2018).
 - Even younger Swedish expatriates who have lived for decades in countries with less favourable institutions retain relatively high social trust, suggesting that institutional exposure need not erase historically acquired trust (Bergh & Öhrvall, 2018).
 
-### 35. Bergh & Lyttkens (2014). Measuring Institutional Quality in Ancient Athens
+### 37. Bergh & Lyttkens (2014). Measuring Institutional Quality in Ancient Athens
 *Journal of Institutional Economics*. [DOI](https://doi.org/10.1017/S174413741300043X)
 
 - A reconstruction of economic freedom in fourth-century BCE Athens yields an Economic Freedom Index score of 8.8 out of 10, comparable to those of the highest-ranked modern economies, notwithstanding severe restrictions on the freedoms of women and enslaved people (Bergh & Lyttkens, 2014).
 - The high estimated degree of economic freedom is robust to a range of alternative historical assumptions and suggests a plausible institutional contribution to Athenian prosperity, without establishing a causal effect (Bergh & Lyttkens, 2014).
 
-### 36. Bergh (2008a). A Critical Note on the Theory of Inequity Aversion
+### 38. Bergh (2008a). A Critical Note on the Theory of Inequity Aversion
 *Journal of Socio-Economics*. [DOI](https://doi.org/10.1016/j.socec.2008.04.008)
 
 - Judgements of distributive fairness depend not only on outcomes but also on the procedures and legitimate entitlements through which inequalities arise (Bergh, 2008a).
@@ -275,29 +288,53 @@ This selected collection contains 41 distinct works. Suggested sentences are par
 
 ## Growth
 
-### 37. Bergh & Bjørnskov (2021). Does Economic Freedom Boost Growth for Everyone?
+### 39. Bergh & Bjørnskov (2021). Does Economic Freedom Boost Growth for Everyone?
 *Kyklos*. [DOI](https://doi.org/10.1111/kykl.12262)
 
 - In panel data for 145 countries, improvements in institutional and policy-related economic freedom are positively associated with income growth across all five income quintiles, with no systematic significant differences between quintiles (Bergh & Bjørnskov, 2021).
 - The growth association of a smaller government sector differs across political regimes, with significant positive associations across all income quintiles in democracies but more heterogeneous associations in autocracies (Bergh & Bjørnskov, 2021).
 - Faster conditional convergence in the lowest income quintile suggests that the long-run distributional consequences of economic freedom may differ from its shorter-run consequences (Bergh & Bjørnskov, 2021).
 
-### 38. Bergh & Henrekson (2011). Government Size and Growth: A Survey and Interpretation of the Evidence
+### 40. Bergh & Henrekson (2011). Government Size and Growth: A Survey and Interpretation of the Evidence
 *Journal of Economic Surveys*. [DOI](https://doi.org/10.1111/j.1467-6419.2011.00697.x)
 
 - A review of panel studies of affluent countries finds that a ten-percentage-point increase in taxes or expenditure relative to GDP is associated with approximately 0.5–1 percentage points lower annual economic growth, although the correlation does not establish a causal effect (Bergh & Henrekson, 2011).
 - The growth implications of public finances depend on their composition, with taxes on income and social transfers generally showing less favourable growth associations than indirect taxes and public investment, including human capital formation (Bergh & Henrekson, 2011).
 - High historical social trust and growth-friendly policies outside the fiscal domain are two plausible explanations for why some high-tax countries nonetheless achieve relatively strong economic growth (Bergh & Henrekson, 2011).
 
+### 41. Bergh & Karlsson (2010). Government Size and Growth: Accounting for Economic Freedom and Globalization
+*Public Choice 142, 195–213*. [Original publication](https://doi.org/10.1007/s11127-009-9484-1)
+
+- In a panel of affluent countries from 1970 to 2005, government size measured by tax revenue as a share of GDP is negatively associated with economic growth (Bergh & Karlsson, 2010).
+- High-tax countries experienced above-average increases in economic freedom and globalization, suggesting that openness and market-oriented reforms may mitigate the growth costs associated with large government (Bergh & Karlsson, 2010).
+- In the rich-country sample, the negative association between government size and growth becomes more robust when controlling for inflation, unemployment, exports and freedom to trade (Bergh & Karlsson, 2010).
+
 ## Migration
 
-### 39. Bergh (2017). Explaining the Labor Market Gaps Between Immigrants and Natives in the OECD
+### 42. Bergh (2017). Explaining the Labor Market Gaps Between Immigrants and Natives in the OECD
 *Migration Letters*. [Original publication](https://migrationletters.com/index.php/ml/article/view/330)
 
 - Across OECD countries, larger immigrant-native gaps in labour-market outcomes are associated with more favourable public attitudes towards immigration, suggesting that supportive attitudes and successful economic integration need not coincide (Bergh, 2017).
 - Wider collective bargaining coverage is associated with higher immigrant unemployment relative to native unemployment in cross-country estimates using Bayesian model averaging (Bergh, 2017).
 - Labour-market institutions that protect incumbent workers from wage competition may simultaneously reduce native workers' concerns about immigration and make employment more difficult for immigrants (Bergh, 2017).
 - Cross-country measures of multicultural and integration policy are not robustly associated with better immigrant employment outcomes in the studied sample (Bergh, 2017).
+
+## The sharing economy, technology and entrepreneurship
+
+### 43. Bergh, Funcke & Wernberg (2021). The Sharing Economy: Definition, Measurement and Its Relationship to Capitalism
+*International Review of Entrepreneurship 19(1), 69–92*. [Original publication](https://www.senatehall.com/entrepreneurship?article=679)
+
+- The sharing economy can be defined by three features: decentralized supply, ad hoc matching and microtransactions, without excluding profit-seeking or monetary exchange (Bergh et al., 2021).
+- Clickstream data from 2016–2017 reveal a highly concentrated sharing economy: six percent of the identified services accounted for 90 percent of observed web traffic (Bergh et al., 2021).
+- Across 114 countries, high-speed internet access is the strongest correlate of sharing economy usage, while greater regulatory freedom is also positively associated with usage after controlling for income and infrastructure (Bergh et al., 2021).
+- Sharing economy services complement rather than replace capitalist enterprise, enabling new entrepreneurial activities through digital technology (Bergh et al., 2021).
+
+### 44. Bergh & Funcke (2020). Social Trust and Sharing Economy Size: Country-Level Evidence from Home Sharing Services
+*Applied Economics Letters 27(19), 1592–1595*. [Original publication](https://doi.org/10.1080/13504851.2019.1701180)
+
+- Although raw correlations between social trust and the penetration of home-sharing platforms are positive, the association becomes negative when broadband access is taken into account (Bergh & Funcke, 2020).
+- Economic openness and access to broadband are positively associated with the penetration of Airbnb and Flipkey across countries (Bergh & Funcke, 2020).
+- The findings suggest that reputation systems, platform rules and third-party enforcement enable trust-intensive transactions even in societies with low generalized social trust (Bergh & Funcke, 2020).
 
 ## Swedish text books
 
@@ -308,7 +345,7 @@ This selected collection contains 41 distinct works. Suggested sentences are par
 
 ## Other writing (selection)
 
-### 41. Bergh (2008c). Hur blev Sverige rikt och jämlikt?
+### 46. Bergh (2008c). Hur blev Sverige rikt och jämlikt?
 *Ekonomisk Debatt*. [Original publication](https://www.nationalekonomi.se/wp-content/uploads/2000/01/36-5-ab.pdf)
 
 - Much of Sweden's transformation into a prosperous and relatively equal society occurred before the expansion of its high-tax welfare state (Bergh, 2008c).
