@@ -68,6 +68,9 @@ on:
           - "Do the Poor Benefit from Globalization Regardless of Institutional Quality?"
           - "The Sharing Economy: Definition, Measurement and Its Relationship to Capitalism"
           - "Social Trust and Sharing Economy Size: Country-Level Evidence from Home Sharing Services"
+          - "Vouchers as Innovation Contracts"
+          - "Must Capital Income Increase Long-Term Inequality? Evidence from Sweden 1991–2021"
+          - "Rural Retrenchment and Marginalization in Sweden? Evidence From Employment Registers and Survey Data"
 
 permissions:
   contents: read

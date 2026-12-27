@@ -1,8 +1,8 @@
 # Suggested citations – Andreas Bergh
 
-*Research archive, 26 December 2026*
+*Research archive, 27 December 2026*
 
-This collection covers 43 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
+This collection covers 46 distinct published journal articles represented in the archive, including the articles in *Ekonomisk Debatt*, followed by two working papers and separate notes on the book and report. Each bullet is a standalone suggested sentence for a literature review, not a quotation from the original publication. Where a paper has several distinct citable findings, each is given its own sentence. The wording distinguishes theoretical predictions, historical interpretations, empirical associations and evidence from causal research designs. Duplicate PDFs and manuscript versions are not counted as separate publications. Publication years refer to the final journal versions where identifiable. The year suffixes distinguish items within this collection and should be adapted to the bibliography in which they are used.
 
 ## 1. Welfare states, redistribution, government size and reform
 
@@ -323,6 +323,30 @@ This collection covers 43 distinct published journal articles represented in the
 - Although raw correlations between social trust and the penetration of home-sharing platforms are positive, the association becomes negative when broadband access is taken into account (Bergh & Funcke, 2020).
 - Economic openness and access to broadband are positively associated with the penetration of Airbnb and Flipkey across countries (Bergh & Funcke, 2020).
 - The findings suggest that reputation systems, platform rules and third-party enforcement enable trust-intensive transactions even in societies with low generalized social trust (Bergh & Funcke, 2020).
+
+### 48. Bergh (2026). Vouchers as Innovation Contracts
+*Economics of Governance 27, article 68*. [Original publication](https://doi.org/10.1007/s10101-026-00408-9)
+
+- When innovative effort cannot be directly contracted upon, vouchers give providers incentives to discover cost-reducing production methods by letting them retain the resulting savings (Bergh, 2026).
+- In a model with fixed service quality, cost-reducing innovation can improve economic efficiency without necessarily generating fiscal savings: public expenditure falls only if voucher payments are below the cost of equivalent public provision (Bergh, 2026).
+- In a two-period voucher model, the greater the share of future cost savings that providers expect the government to claw back through lower vouchers, the less they invest in innovation (Bergh, 2026).
+- In the model, stable voucher payments and quality monitoring are distinct, complementary policy tools: the former supports quality-preserving innovation, while the latter discourages cost reductions that lower service quality (Bergh, 2026).
+
+### 49. Bergh & Nordin (2026). Must Capital Income Increase Long-Term Inequality? Evidence from Sweden 1991–2021
+*Journal of the Finnish Economic Association 7(1), 73–83*. [Original publication](https://doi.org/10.33358/jfea.163691)
+
+- Capital income need not increase long-term income inequality: in Sweden during 1991–2006, including capital income reduced both upper- and lower-half percentile ratios, while barely changing the long-term Gini coefficient (Bergh & Nordin, 2026).
+- Including capital income, Sweden's Gini for individual disposable incomes summed over 2007–2021 was 21.2% higher than for incomes summed over 1991–2006, while the annual-income Gini rose by 14.8% from 2006 to 2021 (Bergh & Nordin, 2026).
+- Including capital income raised the long-term disposable-income Gini in Sweden by approximately 11% during 2007–2021, whereas its contribution was negligible during 1991–2006 (Bergh & Nordin, 2026).
+- The correlation between capital income and other disposable income in Sweden went from negative in the early 1990s to positive from around 2006; increased incentives for income shifting after the 2006 tax reform are one plausible, but not causally established, explanation (Bergh & Nordin, 2026).
+
+### 50. Bergh, Sandberg & Wittberg (2026). Rural Retrenchment and Marginalization in Sweden? Evidence From Employment Registers and Survey Data
+*Population, Space and Place 32(3), e70250*. [Original publication](https://doi.org/10.1002/psp.70250)
+
+- Between 1993 and 2023, per capita public employment declined less in rural than in urban Swedish municipalities, while per capita employment in healthcare and education, including public and private providers, expanded more in rural municipalities (Bergh, Sandberg & Wittberg, 2026).
+- Population decline explains part, but not all, of the growth in rural welfare service employment per capita: absolute employment in these services remained stable or increased slightly (Bergh, Sandberg & Wittberg, 2026).
+- In contrast to welfare service employment, per capita employment across core state functions such as policing, the judiciary and the military declined particularly in rural Swedish municipalities (Bergh, Sandberg & Wittberg, 2026).
+- Survey evidence through 2022 shows that satisfaction with public services remained stable or increased in rural Sweden, while metropolitan municipalities lost their earlier satisfaction advantage (Bergh, Sandberg & Wittberg, 2026).
 
 ## 5. Working papers (not counted as published journal articles)
 

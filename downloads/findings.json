@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Suggested paraphrases; cite original work.",
   "works": [
     {
@@ -28,6 +28,37 @@
       "venue": "Social Science Quarterly 103(7), 1719–1731",
       "source": "https://doi.org/10.1111/ssqu.13227",
       "doi": "10.1111/ssqu.13227"
+    },
+    {
+      "slug": "2026-capital-income-long-term-inequality",
+      "authors": "Bergh & Nordin",
+      "year": 2026,
+      "citation_year": "2026",
+      "title": "Must Capital Income Increase Long-Term Inequality? Evidence from Sweden 1991–2021",
+      "group": 2,
+      "topic": "The welfare state and inequality",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Capital income need not increase long-term income inequality: in Sweden during 1991–2006, including capital income reduced both upper- and lower-half percentile ratios, while barely changing the long-term Gini coefficient (Bergh & Nordin, 2026)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Including capital income, Sweden's Gini for individual disposable incomes summed over 2007–2021 was 21.2% higher than for incomes summed over 1991–2006, while the annual-income Gini rose by 14.8% from 2006 to 2021 (Bergh & Nordin, 2026)."
+        },
+        {
+          "id": "finding-3",
+          "text": "Including capital income raised the long-term disposable-income Gini in Sweden by approximately 11% during 2007–2021, whereas its contribution was negligible during 1991–2006 (Bergh & Nordin, 2026)."
+        },
+        {
+          "id": "finding-4",
+          "text": "The correlation between capital income and other disposable income in Sweden went from negative in the early 1990s to positive from around 2006; increased incentives for income shifting after the 2006 tax reform are one plausible, but not causally established, explanation (Bergh & Nordin, 2026)."
+        }
+      ],
+      "venue": "Journal of the Finnish Economic Association 7(1), 73–83",
+      "source": "https://doi.org/10.33358/jfea.163691",
+      "doi": "10.33358/jfea.163691"
     },
     {
       "slug": "2020-globalization-social-spending",
@@ -343,6 +374,37 @@
       "venue": "Political Studies",
       "source": "https://doi.org/10.1111/j.1467-9248.2004.00506.x",
       "doi": "10.1111/j.1467-9248.2004.00506.x"
+    },
+    {
+      "slug": "2026-vouchers-innovation-contracts",
+      "authors": "Bergh",
+      "year": 2026,
+      "citation_year": "2026",
+      "title": "Vouchers as Innovation Contracts",
+      "group": 3,
+      "topic": "Welfare state reform",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "When innovative effort cannot be directly contracted upon, vouchers give providers incentives to discover cost-reducing production methods by letting them retain the resulting savings (Bergh, 2026)."
+        },
+        {
+          "id": "finding-2",
+          "text": "In a model with fixed service quality, cost-reducing innovation can improve economic efficiency without necessarily generating fiscal savings: public expenditure falls only if voucher payments are below the cost of equivalent public provision (Bergh, 2026)."
+        },
+        {
+          "id": "finding-3",
+          "text": "In a two-period voucher model, the greater the share of future cost savings that providers expect the government to claw back through lower vouchers, the less they invest in innovation (Bergh, 2026)."
+        },
+        {
+          "id": "finding-4",
+          "text": "In the model, stable voucher payments and quality monitoring are distinct, complementary policy tools: the former supports quality-preserving innovation, while the latter discourages cost reductions that lower service quality (Bergh, 2026)."
+        }
+      ],
+      "venue": "Economics of Governance 27, article 68",
+      "source": "https://doi.org/10.1007/s10101-026-00408-9",
+      "doi": "10.1007/s10101-026-00408-9"
     },
     {
       "slug": "2025-retrenchment-without-liberalisation",
@@ -833,6 +895,37 @@
       "venue": "World Development 38(9), 1191–1203",
       "source": "https://doi.org/10.1016/j.worlddev.2010.02.020",
       "doi": "10.1016/j.worlddev.2010.02.020"
+    },
+    {
+      "slug": "2026-rural-retrenchment-marginalization",
+      "authors": "Bergh, Sandberg & Wittberg",
+      "year": 2026,
+      "citation_year": "2026",
+      "title": "Rural Retrenchment and Marginalization in Sweden? Evidence From Employment Registers and Survey Data",
+      "group": 5,
+      "topic": "Corruption & Local government",
+      "kind": "Journal article",
+      "findings": [
+        {
+          "id": "finding-1",
+          "text": "Between 1993 and 2023, per capita public employment declined less in rural than in urban Swedish municipalities, while per capita employment in healthcare and education, including public and private providers, expanded more in rural municipalities (Bergh, Sandberg & Wittberg, 2026)."
+        },
+        {
+          "id": "finding-2",
+          "text": "Population decline explains part, but not all, of the growth in rural welfare service employment per capita: absolute employment in these services remained stable or increased slightly (Bergh, Sandberg & Wittberg, 2026)."
+        },
+        {
+          "id": "finding-3",
+          "text": "In contrast to welfare service employment, per capita employment across core state functions such as policing, the judiciary and the military declined particularly in rural Swedish municipalities (Bergh, Sandberg & Wittberg, 2026)."
+        },
+        {
+          "id": "finding-4",
+          "text": "Survey evidence through 2022 shows that satisfaction with public services remained stable or increased in rural Sweden, while metropolitan municipalities lost their earlier satisfaction advantage (Bergh, Sandberg & Wittberg, 2026)."
+        }
+      ],
+      "venue": "Population, Space and Place 32(3), e70250",
+      "source": "https://doi.org/10.1002/psp.70250",
+      "doi": "10.1002/psp.70250"
     },
     {
       "slug": "2024-municipally-owned-corporations",

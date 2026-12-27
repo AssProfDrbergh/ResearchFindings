@@ -16,7 +16,7 @@ IFN = "https://www.ifn.se/forskare/ifn-forskare/andreas-bergh/"
 CV = "https://drbergh.substack.com/p/cv"
 MANAGE = "https://github.com/AssProfDrbergh/ResearchFindings/actions/workflows/publish.yml"
 HIDDEN = ROOT / "source" / "hidden-papers.json"
-UPDATED = "2026-12-26"
+UPDATED = "2026-12-27"
 
 # Topic headings from Andreas Bergh's topic-arranged publication CV.
 # Topics are independent of publication type, so journal counts stay accurate.
@@ -140,7 +140,7 @@ def header(prefix, preview):
 
 def footer(prefix):
     return f'''<footer><div class="footer-inner"><p><strong>Andreas Bergh</strong><br>Associate professor of economics · Lund University &amp; IFN</p>
-<p><a href="{HOMEPAGE}">Academic homepage</a> · <a href="{ORCID}">ORCID</a> · <a href="{IFN}">IFN publications</a><br><span class="muted">Guide updated 26 December 2026 · <a href="{prefix}about.html">How to cite</a></span></p></div></footer></body></html>'''
+<p><a href="{HOMEPAGE}">Academic homepage</a> · <a href="{ORCID}">ORCID</a> · <a href="{IFN}">IFN publications</a><br><span class="muted">Guide updated 27 December 2026 · <a href="{prefix}about.html">How to cite</a></span></p></div></footer></body></html>'''
 
 def card(p):
     tags = GROUPS[p["group"]][0]
@@ -203,7 +203,7 @@ def about_page(papers, preview):
 <h2>What is included?</h2><p>{len(papers)} distinct works, including the publication types currently selected for the guide. This is a selected collection and does not replace the full <a href="{IFN}">IFN publication list</a> or the <a href="{CV}">CV</a>.</p>
 <h2>Research integrity</h2><p>The guide distinguishes theoretical results, associations, historical interpretations and causal evidence. It is not a new paper, independent validation of results, or a substitute for reading the sources. The original article is authoritative; any source-specific note is shown alongside the relevant claim.</p>
 <h2>Author</h2><p>Andreas Bergh is an associate professor of economics at Lund University and a fellow at IFN. See his <a href="{HOMEPAGE}">homepage</a>, <a href="{PROFILE}">Lund research profile</a> and <a href="{ORCID}">ORCID</a> for more information.</p>
-<h2>Download</h2><p><a href="downloads/citation-guide.md" download>Markdown guide</a> · <a href="downloads/findings.csv" download>CSV</a> · <a href="downloads/findings.json" download>JSON</a>. Last updated 26 December 2026.</p></main>'''+footer("")
+<h2>Download</h2><p><a href="downloads/citation-guide.md" download>Markdown guide</a> · <a href="downloads/findings.csv" download>CSV</a> · <a href="downloads/findings.json" download>JSON</a>. Last updated 27 December 2026.</p></main>'''+footer("")
 
 def build(out, preview):
     all_papers=parse()
